@@ -1,0 +1,38 @@
+[
+  {
+    "id": 1,
+    "userId": 1,
+    "role": "student",
+    "activityId": 1,
+    "createdAt": 1775112840899,
+    "checkedIn": false,
+    "checkinAt": 0
+  },
+  {
+    "id": 3,
+    "userId": 2,
+    "role": "student",
+    "activityId": 2,
+    "createdAt": 1775479751943,
+    "checkedIn": false,
+    "checkinAt": 0
+  },
+  {
+    "id": 4,
+    "userId": 2,
+    "role": "student",
+    "activityId": 3,
+    "createdAt": 1775799455396,
+    "checkedIn": false,
+    "checkinAt": 0
+  },
+  {
+    "id": 5,
+    "userId": 2,
+    "role": "student",
+    "activityId": 9,
+    "createdAt": 1775806643543,
+    "checkedIn": false,
+    "checkinAt": 0
+  }
+]

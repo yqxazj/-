@@ -1,0 +1,20 @@
+[
+  {
+    "id": 2,
+    "orgId": 1,
+    "studentId": 2,
+    "reason": "",
+    "status": "pending",
+    "remark": "",
+    "createdAt": 1775113945125
+  },
+  {
+    "id": 1,
+    "orgId": 1,
+    "studentId": 1,
+    "reason": "????",
+    "status": "approved",
+    "remark": "ok",
+    "createdAt": 1775112858404
+  }
+]

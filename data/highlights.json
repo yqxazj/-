@@ -1,0 +1,23 @@
+[
+  {
+    "id": 101,
+    "activityId": 1,
+    "title": "校运会志愿服务剪影",
+    "description": "赛场内外的秩序维护、物资搬运与信息指引。",
+    "coverText": "精彩瞬间"
+  },
+  {
+    "id": 102,
+    "activityId": 2,
+    "title": "走进社区敬老院",
+    "description": "陪伴与关怀，传递青年温度。",
+    "coverText": "温暖行动"
+  },
+  {
+    "id": 103,
+    "activityId": 5,
+    "title": "无偿献血现场",
+    "description": "协助献血车有序开展，致敬每一位献血者。",
+    "coverText": "爱心接力"
+  }
+]

@@ -1,0 +1,38 @@
+[
+  {
+    "id": 4,
+    "userId": 3,
+    "role": "org",
+    "title": "欢迎使用校园平台",
+    "content": "这里是消息中心。你可以在后续功能中获得系统通知与审核结果。",
+    "createdAt": 1775806854633,
+    "read": true
+  },
+  {
+    "id": 3,
+    "userId": 1,
+    "role": "admin",
+    "title": "欢迎使用校园平台",
+    "content": "这里是消息中心。你可以在后续功能中获得系统通知与审核结果。",
+    "createdAt": 1775806781912,
+    "read": true
+  },
+  {
+    "id": 2,
+    "userId": 2,
+    "role": "student",
+    "title": "欢迎使用校园平台",
+    "content": "这里是消息中心。你可以在后续功能中获得系统通知与审核结果。",
+    "createdAt": 1775113907540,
+    "read": true
+  },
+  {
+    "id": 1,
+    "userId": 1,
+    "role": "student",
+    "title": "欢迎使用校园平台",
+    "content": "这里是消息中心。你可以在后续功能中获得系统通知与审核结果。",
+    "createdAt": 1775113150985,
+    "read": false
+  }
+]

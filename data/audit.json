@@ -1,0 +1,249 @@
+[
+  {
+    "at": 1775963432606,
+    "action": "admin_school_save",
+    "role": "admin",
+    "userId": 1,
+    "detail": {
+      "code": "111"
+    }
+  },
+  {
+    "at": 1775963446254,
+    "action": "admin_school_save",
+    "role": "admin",
+    "userId": 1,
+    "detail": {
+      "code": "111"
+    }
+  },
+  {
+    "at": 1775963488239,
+    "action": "admin_school_save",
+    "role": "admin",
+    "userId": 1,
+    "detail": {
+      "code": "111"
+    }
+  },
+  {
+    "at": 1775963516563,
+    "action": "admin_school_save",
+    "role": "admin",
+    "userId": 1,
+    "detail": {
+      "code": "111"
+    }
+  },
+  {
+    "at": 1775965925622,
+    "action": "admin_school_save",
+    "role": "admin",
+    "userId": 1,
+    "detail": {
+      "code": "111"
+    }
+  },
+  {
+    "at": 1775969458840,
+    "action": "admin_roster_import",
+    "role": "admin",
+    "userId": 1,
+    "detail": {
+      "schoolCode": "111",
+      "imported": 15
+    }
+  },
+  {
+    "at": 1775969471485,
+    "action": "admin_student_closed_list_view",
+    "role": "admin",
+    "userId": 1,
+    "total": 0
+  },
+  {
+    "at": 1775969535655,
+    "action": "admin_message_broadcast",
+    "role": "admin",
+    "userId": 1,
+    "targetRole": "student",
+    "titleLen": 1,
+    "contentLen": 1
+  },
+  {
+    "at": 1775973757929,
+    "action": "admin_student_closed_list_view",
+    "role": "admin",
+    "userId": 1,
+    "total": 0
+  },
+  {
+    "at": 1775978724488,
+    "action": "admin_student_closed_list_view",
+    "role": "admin",
+    "userId": 1,
+    "total": 0
+  },
+  {
+    "at": 1775978725286,
+    "action": "admin_student_closed_list_view",
+    "role": "admin",
+    "userId": 1,
+    "total": 0
+  },
+  {
+    "at": 1775978726538,
+    "action": "admin_student_closed_list_view",
+    "role": "admin",
+    "userId": 1,
+    "total": 0
+  },
+  {
+    "at": 1775978736219,
+    "action": "admin_student_closed_list_view",
+    "role": "admin",
+    "userId": 1,
+    "total": 0
+  },
+  {
+    "at": 1775978737318,
+    "action": "admin_student_closed_list_view",
+    "role": "admin",
+    "userId": 1,
+    "total": 0
+  },
+  {
+    "at": 1775978772741,
+    "action": "admin_student_closed_list_view",
+    "role": "admin",
+    "userId": 1,
+    "total": 0
+  },
+  {
+    "at": 1775995992164,
+    "action": "admin_school_save",
+    "role": "admin",
+    "userId": 1,
+    "detail": {
+      "code": "111"
+    }
+  },
+  {
+    "at": 1775996019838,
+    "action": "admin_student_closed_list_view",
+    "role": "admin",
+    "userId": 1,
+    "total": 0
+  },
+  {
+    "at": 1775996030643,
+    "action": "admin_student_closed_list_view",
+    "role": "admin",
+    "userId": 1,
+    "total": 0
+  },
+  {
+    "at": 1775996218845,
+    "action": "admin_student_closed_list_view",
+    "role": "admin",
+    "userId": 1,
+    "total": 0
+  },
+  {
+    "at": 1775996221171,
+    "action": "admin_student_closed_list_view",
+    "role": "admin",
+    "userId": 1,
+    "total": 0
+  },
+  {
+    "at": 1775996232245,
+    "action": "admin_message_broadcast",
+    "role": "admin",
+    "userId": 1,
+    "targetRole": "student",
+    "titleLen": 1,
+    "contentLen": 1
+  },
+  {
+    "at": 1776406818863,
+    "action": "admin_student_closed_list_view",
+    "role": "admin",
+    "userId": 1,
+    "total": 0
+  },
+  {
+    "at": 1776407533952,
+    "action": "admin_student_closed_list_view",
+    "role": "admin",
+    "userId": 1,
+    "total": 0
+  },
+  {
+    "at": 1776408262686,
+    "action": "discussion_post_student",
+    "role": "student",
+    "userId": 3,
+    "activityId": 6
+  },
+  {
+    "at": 1776408569120,
+    "action": "admin_student_closed_list_view",
+    "role": "admin",
+    "userId": 1,
+    "total": 0
+  },
+  {
+    "at": 1776612058918,
+    "action": "admin_student_closed_list_view",
+    "role": "admin",
+    "userId": 1,
+    "total": 0
+  },
+  {
+    "at": 1776615820476,
+    "action": "admin_student_closed_list_view",
+    "role": "admin",
+    "userId": 1,
+    "total": 0
+  },
+  {
+    "at": 1776615829232,
+    "action": "admin_student_closed_list_view",
+    "role": "admin",
+    "userId": 1,
+    "total": 0
+  },
+  {
+    "at": 1776615840376,
+    "action": "admin_message_broadcast",
+    "role": "admin",
+    "userId": 1,
+    "targetRole": "student",
+    "titleLen": 1,
+    "contentLen": 1
+  },
+  {
+    "at": 1776617503617,
+    "action": "admin_student_closed_list_view",
+    "role": "admin",
+    "userId": 1,
+    "total": 0
+  },
+  {
+    "at": 1776617515993,
+    "action": "admin_message_broadcast",
+    "role": "admin",
+    "userId": 1,
+    "targetRole": "all",
+    "titleLen": 1,
+    "contentLen": 1
+  },
+  {
+    "at": 1778378844910,
+    "action": "admin_student_closed_list_view",
+    "role": "admin",
+    "userId": 1,
+    "total": 0
+  }
+]
