@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+    <title>校园志愿 · 小程序版</title>
+    <meta name="theme-color" content="#07c160" />
+    <script type="module" crossorigin src="/assets/index-CBCLN08A.js"></script>
+    <link rel="modulepreload" crossorigin href="/assets/vendor-qrcode-J7Vvvh8B.js">
+    <link rel="modulepreload" crossorigin href="/assets/vendor-scan-CTaDD5u6.js">
+    <link rel="modulepreload" crossorigin href="/assets/vendor-amap-BR5CYnbp.js">
+    <link rel="stylesheet" crossorigin href="/assets/index-CsMH7THj.css">
+  </head>
+  <body>
+    <div id="app"></div>
+    <script>
+      // 不能直接双击打开 HTML：file:// 下 ES 模块无法加载，页面会空白
+      if (location.protocol === 'file:') {
+        document.getElementById('app').innerHTML =
+          '<article style="max-width:520px;margin:40px auto;padding:24px;font-family:system-ui;line-height:1.6;color:#333">' +
+          '<h1 style="color:#07c160;margin-top:0">请用开发服务器打开</h1>' +
+          '<p>本项目是 Vite 工程，脚本路径以 <code>/src/...</code> 开头，必须通过本地 HTTP 服务访问，不能双击 <code>index.html</code>。</p>' +
+          '<ol><li>打开终端（PowerShell）</li><li><code>cd</code> 到目录：<code>web</code></li><li>执行：<code>npm run dev</code></li><li>浏览器打开终端里显示的地址（一般为 <strong>http://localhost:5173</strong>）</li><li>手机扫码需 HTTPS 时用：<code>npm run dev:https</code></li></ol>' +
+          '<p style="color:#6b7280;font-size:14px">打包后可执行 <code>npm run build</code>，再 <code>npm run preview</code> 预览。</p>' +
+          '</article>'
+      }
+    </script>
+  </body>
+</html>
